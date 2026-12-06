@@ -314,6 +314,13 @@ graph TD
 ## My Projects & Technical Work
 
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=95&color=0:081A3A,35:075985,70:6D28D9,100:0891B2&text=PROJECT%20SHOWCASE&fontColor=FFFFFF&fontSize=30&fontAlignY=52&animation=twinkling" width="100%" alt="Animated project showcase banner" />
+
+</div>
+
+
+<div align="center">
   <img src="https://img.shields.io/badge/06%20SELECTED%20PROJECTS-0EA5E9?style=for-the-badge&labelColor=0B1220" alt="Six selected projects" />
   <img src="https://img.shields.io/badge/CYBERSECURITY%20%7C%20AI%20%7C%20SOFTWARE-7C3AED?style=for-the-badge&labelColor=0B1220" alt="Project focus" />
 </div>
