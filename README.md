@@ -45,6 +45,26 @@ I am continuously developing my technical knowledge through research, structured
 
 My profile separates what I identify with from what I am currently studying. The tools and topics below are a learning map, not a claim that I have used or mastered every technology listed.
 
+## Digital Badges
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/CYBERSECURITY-RESEARCH-0E7490?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Cybersecurity research badge" />
+<img src="https://img.shields.io/badge/ETHICAL%20HACKING-CEH-1D4ED8?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Ethical hacking CEH badge" />
+<img src="https://img.shields.io/badge/CYBER%20PSYCHOLOGY-RESEARCH-7C3AED?style=for-the-badge&logo=brain&logoColor=white" alt="Cyber psychology research badge" />
+<img src="https://img.shields.io/badge/FULL%20STACK-DEVELOPMENT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Full stack development badge" />
+<img src="https://img.shields.io/badge/UI%2FUX-DESIGN-DB2777?style=for-the-badge&logo=figma&logoColor=white" alt="UI UX design badge" />
+<img src="https://img.shields.io/badge/DIGITAL-SAFETY-059669?style=for-the-badge&logo=shield&logoColor=white" alt="Digital safety badge" />
+<img src="https://img.shields.io/badge/PYTHON-LEARNING-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python learning badge" />
+<img src="https://img.shields.io/badge/AI-EXPLORATION-9333EA?style=for-the-badge&logo=openai&logoColor=white" alt="AI exploration badge" />
+<img src="https://img.shields.io/badge/CONTINUOUS-LEARNING-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Continuous learning badge" />
+
+</div>
+
+<sub>These are profile topic and skill badges, not additional certification credentials.</sub>
+
+---
+
 ## Quick Stats & Highlights
 
 <div align="center">
