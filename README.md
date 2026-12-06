@@ -2,9 +2,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:050816,25:102A56,55:075985,80:0891B2,100:06B6D4&text=HEMANATHAN%20E&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=CYBERSECURITY%20%E2%80%A2%20DEVELOPMENT%20%E2%80%A2%20INNOVATION&descAlignY=59&descSize=14&animation=fadeIn" width="100%" alt="Animated technology banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:050816,25:102A56,55:075985,80:0891B2,100:06B6D4&text=HEMANATHAN%20E&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=CYBERSECURITY%20%E2%80%A2%20CYBER%20PSYCHOLOGY%20%E2%80%A2%20SOFTWARE%20DEVELOPMENT&descAlignY=59&descSize=14&animation=fadeIn" width="100%" alt="Animated technology banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2300&pause=800&color=22D3EE&center=true&vCenter=true&width=850&lines=Cybersecurity+Researcher;Certified+Ethical+Hacker;Founder+%26+CEO+%7C+Cyber+World+University;Building+Cybersecurity+Learning+Opportunities;Learn.+Build.+Secure.+Rise." alt="Animated role introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2300&pause=800&color=22D3EE&center=true&vCenter=true&width=850&lines=Cybersecurity+Researcher;Certified+Ethical+Hacker;Cyber+Psychology+Researcher;Full+Stack+Developer;UI%2FUX+Designer;Learn.+Build.+Secure.+Rise." alt="Animated role introduction" />
 
 <p>
   <img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-0891B2?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Cybersecurity focus" />
@@ -27,7 +27,7 @@
 
 <div align="center">
 
-**[ABOUT](#about-me) · [CWU](#cyber-world-university-cwu) · [SKILLS](#technology-toolkit) · [PROJECTS](#my-projects--technical-work) · [ROADMAP](#personal-learning-roadmap) · [CONTRIBUTIONS](#contribution-snake) · [CONNECT](#connect)**
+**[ABOUT](#about-me) · [INTERESTS](#areas-of-interest) · [SKILLS](#technology-toolkit) · [PROJECTS](#my-projects--technical-work) · [ROADMAP](#personal-learning-roadmap) · [CONTRIBUTIONS](#contribution-snake) · [CONNECT](#connect)**
 
 </div>
 
@@ -39,7 +39,9 @@
 
 ## About Me
 
-Hi, I'm **Hemanathan E**. I am interested in cybersecurity, ethical hacking, software development, and emerging technologies. I enjoy understanding how technology works and steadily developing practical skills through learning, experimentation, and projects.
+Hi, I'm **Hemanathan E**. I am a **Cybersecurity Researcher, Certified Ethical Hacker (CEH), and Cyber Psychology Researcher** with interests in full-stack development and UI/UX design. I explore how people interact with technology, how digital systems can be secured, and how useful software can be designed and built. I also have experience teaching cybersecurity concepts to **1000+ learners**.
+
+I am continuously developing my technical knowledge through research, structured learning, practical experiments, and project work. My goal is to combine security awareness, human-centred thinking, and software engineering to create technology that is useful and responsible.
 
 My profile separates what I identify with from what I am currently studying. The tools and topics below are a learning map, not a claim that I have used or mastered every technology listed.
 
@@ -48,21 +50,22 @@ My profile separates what I identify with from what I am currently studying. The
 <td width="50%" valign="top">
 
 **My interests**
-- Cybersecurity and digital safety
-- Ethical hacking concepts
-- Web and application security
-- Programming and software development
-- AI, automation, and cloud technologies
+- Cybersecurity research and digital safety
+- Ethical hacking and threat analysis
+- Cyber psychology and human behaviour online
+- Full-stack and web application development
+- UI/UX design and human-centred interfaces
+- AI, automation, and emerging technologies
 
 </td>
 <td width="50%" valign="top">
 
 **My working principles**
-- Learn the fundamentals first
+- Put security, privacy, and ethics first
+- Understand users before designing interfaces
 - Practise in safe, authorized environments
-- Build small projects and improve them
-- Read documentation and test carefully
-- Be honest about skills and experience
+- Build, test, document, and improve projects
+- Keep learning and communicate clearly
 
 </td>
 </tr>
@@ -75,50 +78,47 @@ My profile separates what I identify with from what I am currently studying. The
 </div>
 
 
-## Cyber World University (CWU)
+
+
+## Professional Focus
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/CWU-CYBER%20WORLD%20UNIVERSITY-0B1020?style=for-the-badge&logo=academia&logoColor=white" alt="Cyber World University" />
-<img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY%20EDUCATION-0E7490?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Cybersecurity education" />
-<img src="https://img.shields.io/badge/LEARN-ETHICAL%20HACKING-7C3AED?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Ethical hacking learning" />
-<img src="https://img.shields.io/badge/COMMUNITY-DIGITAL%20SAFETY-059669?style=for-the-badge&logo=shield&logoColor=white" alt="Digital safety" />
-<img src="https://img.shields.io/badge/MISSION-LEARN%20%7C%20PRACTISE%20%7C%20PROTECT-F97316?style=for-the-badge&logo=bookstack&logoColor=white" alt="CWU mission" />
+<img src="https://img.shields.io/badge/01-CYBERSECURITY-0891B2?style=for-the-badge&labelColor=0B1220" alt="Cybersecurity" />
+<img src="https://img.shields.io/badge/02-CYBER%20PSYCHOLOGY-7C3AED?style=for-the-badge&labelColor=0B1220" alt="Cyber psychology" />
+<img src="https://img.shields.io/badge/03-FULL%20STACK%20DEVELOPMENT-2563EB?style=for-the-badge&labelColor=0B1220" alt="Full stack development" />
+<img src="https://img.shields.io/badge/04-UI%2FUX%20DESIGN-DB2777?style=for-the-badge&labelColor=0B1220" alt="UI UX design" />
 
 </div>
 
-**Cyber World University (CWU)** is a cybersecurity education initiative focused on making cybersecurity knowledge, ethical hacking concepts, and digital safety awareness more accessible to learners.
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-As Founder & CEO, I work toward building learning content and educational opportunities that encourage responsible technology use, practical understanding, and continuous skill development. My stated teaching experience includes **1000+ learners** through cybersecurity courses.
+### Security & Research
+- Cybersecurity concepts and digital safety
+- Ethical hacking and authorized testing
+- Cyber threat analysis
+- Cyber psychology and online behaviour
 
-### CWU learning focus
+</td>
+<td width="50%" valign="top">
 
-| Learning area | What learners can explore |
-|:---|:---|
-| Cybersecurity Fundamentals | Core security concepts, threats, risks, and safe digital habits |
-| Ethical Hacking | Ethical principles, authorized testing, and security learning labs |
-| Network Security | Networking basics and ways to understand network protection |
-| Web Security | Common web risks, secure development concepts, and OWASP topics |
-| Python for Security | Programming foundations and beginner-friendly security automation |
-| Digital Forensics | Introductory concepts for evidence awareness and digital investigation |
-| Career Roadmap | Learning paths, practical development, and cybersecurity career awareness |
+### Engineering & Design
+- Full-stack web development
+- Frontend development and interface design
+- UI/UX principles and usability
+- AI concepts and practical experimentation
 
-### CWU official platforms
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-<a href="https://cyberworlduniversitycwu.dcms.site"><img src="https://img.shields.io/badge/OFFICIAL%20WEBSITE-Visit%20CWU-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="CWU official website" /></a>
-<a href="https://github.com/cyberworlduniversity"><img src="https://img.shields.io/badge/GITHUB-CWU%20Organization-181717?style=for-the-badge&logo=github&logoColor=white" alt="CWU GitHub organization" /></a>
-<a href="https://youtube.com/@cyberworlduniversity"><img src="https://img.shields.io/badge/YOUTUBE-CWU%20Learning%20Channel-DC2626?style=for-the-badge&logo=youtube&logoColor=white" alt="CWU YouTube channel" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2400&pause=700&color=A78BFA&center=true&vCenter=true&width=760&lines=SECURITY+WITH+HUMAN+UNDERSTANDING;DESIGN+WITH+PURPOSE;DEVELOP+WITH+DISCIPLINE;RESEARCH.+BUILD.+IMPROVE." alt="Animated professional focus" />
 
 </div>
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2200&pause=700&color=F97316&center=true&vCenter=true&width=760&lines=IGNITE+YOUR+CYBERSECURITY+JOURNEY;LEARN+ETHICALLY.+PRACTISE+RESPONSIBLY.;KNOWLEDGE+IS+THE+FIRST+LINE+OF+DEFENCE." alt="Animated Cyber World University slogan" />
-
-</div>
-
 
 ## Learning Lab
 
@@ -239,7 +239,7 @@ As Founder & CEO, I work toward building learning content and educational opport
   <img src="https://img.shields.io/badge/CYBERSECURITY%20%7C%20AI%20%7C%20SOFTWARE-7C3AED?style=for-the-badge&labelColor=0B1220" alt="Project focus" />
 </div>
 
-<p align="center">A curated showcase of the six projects selected for this profile. Each project card uses the same layout, spacing, and badge style for a consistent display on desktop and mobile.</p>
+<p align="center">A curated showcase of six selected projects across cybersecurity, AI, software engineering, and game development. The project panels use a consistent two-column presentation; on narrow screens, GitHub may stack or resize the table automatically.</p>
 
 <table width="100%">
   <tr>
@@ -409,6 +409,6 @@ I aim to understand a concept, plan a small exercise, practise safely, review wh
 
 <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=135&color=0:06B6D4,45:075985,100:050816&animation=fadeIn" width="100%" alt="Decorative footer banner" />
 
-<sub>Thanks for stopping by · Learning in progress · Updated with care</sub>
+<sub>Cybersecurity · Research · Development · Design · Continuous learning</sub>
 
 </div>
