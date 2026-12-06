@@ -34,6 +34,12 @@
 
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=16&duration=1800&pause=500&color=38BDF8&center=true&vCenter=true&width=720&lines=%E2%9C%A6+EXPLORE+%E2%80%A2+EXPERIMENT+%E2%80%A2+BUILD+%E2%9C%A6;%E2%9C%A6+LEARN+%E2%80%A2+CREATE+%E2%80%A2+IMPROVE+%E2%9C%A6;%E2%9C%A6+THINK+SECURELY+%E2%80%A2+BUILD+RESPONSIBLY+%E2%9C%A6" alt="Animated technology motto" />
+
+</div>
+
+<div align="center">
+
 <img src="https://img.shields.io/badge/01-ABOUT%20ME-06B6D4?style=for-the-badge&labelColor=0B1220" alt="About me section" />
 
 </div>
