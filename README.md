@@ -27,7 +27,7 @@
 
 <div align="center">
 
-**[ABOUT](#about-me) · [CWU](#cyber-world-university-cwu) · [SKILLS](#technology-toolkit) · [PROJECTS](#featured-cybersecurity--innovation-projects) · [ROADMAP](#learning-roadmap) · [CONTRIBUTIONS](#contribution-snake) · [CONNECT](#connect)**
+**[ABOUT](#about-me) · [CWU](#cyber-world-university-cwu) · [SKILLS](#technology-toolkit) · [PROJECTS](#my-projects--technical-work) · [ROADMAP](#personal-learning-roadmap) · [CONTRIBUTIONS](#contribution-snake) · [CONNECT](#connect)**
 
 </div>
 
@@ -235,87 +235,99 @@ As Founder & CEO, I work toward building learning content and educational opport
 ## My Projects & Technical Work
 
 <div align="center">
-
-<img src="https://img.shields.io/badge/PROJECTS-6%20SELECTED-0EA5E9?style=for-the-badge" alt="Six selected projects" />
-<img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY%20%7C%20AI%20%7C%20SOFTWARE-7C3AED?style=for-the-badge" alt="Project focus" />
-<img src="https://img.shields.io/badge/BUILD-LEARN-TEST-16A34A?style=for-the-badge" alt="Build learn test" />
-
+  <img src="https://img.shields.io/badge/06%20SELECTED%20PROJECTS-0EA5E9?style=for-the-badge&labelColor=0B1220" alt="Six selected projects" />
+  <img src="https://img.shields.io/badge/CYBERSECURITY%20%7C%20AI%20%7C%20SOFTWARE-7C3AED?style=for-the-badge&labelColor=0B1220" alt="Project focus" />
 </div>
 
-This showcase is intentionally limited to the six projects you selected. Project descriptions below distinguish documented functionality from repositories that are currently empty or at an early stage.
+<p align="center">A curated showcase of the six projects selected for this profile. Each project card uses the same layout, spacing, and badge style for a consistent display on desktop and mobile.</p>
 
-### 01 · NEXORA Assistant — Reverse Engineering & Intelligence Platform
-
-<a href="https://github.com/cyberworlduniversity/NEXORA"><img src="https://img.shields.io/badge/OPEN%20PROJECT-NEXORA-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Open NEXORA" /></a>
-<img src="https://img.shields.io/badge/RUST-CORE-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust core" />
-<img src="https://img.shields.io/badge/STATUS-EARLY%20STAGE-CA8A04?style=flat-square" alt="Early stage" />
-
-An evidence-first reverse-engineering platform concept. The documented architecture plans a Rust analysis core, modular analysis capabilities, controlled sandboxing, evidence-linked findings, and integrations through agent adapters, MCP, and REST APIs.
-
-**Planned areas:** file and binary identification, metadata and structure analysis, dependency exploration, controlled dynamic analysis, vulnerability triage, CLI, and dashboard.
-
-**Current status:** repository initialization stage; not a production-ready reverse-engineering engine.
-
-### 02 · ROVA — Open-World Game Project
-
-<a href="https://github.com/cyberworlduniversity/ROVA"><img src="https://img.shields.io/badge/OPEN%20PROJECT-ROVA-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="Open ROVA" /></a>
-<img src="https://img.shields.io/badge/GAME%20DEVELOPMENT-UNITY-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity" />
-<img src="https://img.shields.io/badge/STATUS-REPOSITORY%20EMPTY-CA8A04?style=flat-square" alt="Repository empty" />
-
-A personal open-world action and driving game concept under ROVA Studios. The intended direction is a mobile-focused island environment with exploration, vehicles, and an urban demo experience.
-
-**Current status:** the GitHub repository currently has no README or source files, so gameplay features and implementation progress are not yet independently documented there.
-
-### 03 · AstraCore Nova — Experimental Computing Prototype
-
-<a href="https://github.com/cyberworlduniversity/AstraCoreNova"><img src="https://img.shields.io/badge/OPEN%20PROJECT-ASTRACORE%20NOVA-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Open AstraCore Nova" /></a>
-<img src="https://img.shields.io/badge/PYTHON-STANDARD%20LIBRARY-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/STATUS-PROTOTYPE%200.1-CA8A04?style=flat-square" alt="Prototype 0.1" />
-
-A clean-room experimental prototype exploring direct Unicode character-stream processing, bounded numerical field updates, and associative recall. It is designed as a computational experiment rather than a conventional trained language model.
-
-**Research focus:** deterministic encoding, retrieval experiments, runtime and memory measurement, and reproducible evaluation.
-
-**Current status:** prototype 0.1; it has not been trained as a general-purpose language model and does not claim general language understanding.
-
-### 04 · NovaOS — Operating System Project
-
-<a href="https://github.com/cyberworlduniversity/NovaOS"><img src="https://img.shields.io/badge/OPEN%20PROJECT-NOVAOS-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Open NovaOS" /></a>
-<img src="https://img.shields.io/badge/STATUS-REPOSITORY%20EMPTY-CA8A04?style=flat-square" alt="Repository empty" />
-
-An operating-system project repository reserved for the NovaOS work.
-
-**Current status:** the repository currently contains no README or source files. Technical architecture, supported platforms, features, and development milestones are therefore not described here.
-
-### 05 · AstraCoreLLM — Language Model Project
-
-<a href="https://github.com/cyberworlduniversity/AstraCoreLLM"><img src="https://img.shields.io/badge/OPEN%20PROJECT-ASTRACORE%20LLM-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Open AstraCoreLLM" /></a>
-<img src="https://img.shields.io/badge/STATUS-REPOSITORY%20EMPTY-CA8A04?style=flat-square" alt="Repository empty" />
-
-A dedicated project space for AstraCoreLLM research and development.
-
-**Current status:** the repository currently contains no README or source files. Model architecture, dataset, training method, capabilities, and evaluation results are not yet documented, so no performance claims are made here.
-
-### 06 · NetReconX — Network Reconnaissance Engine
-
-<a href="https://github.com/cyberworlduniversity/NetReconX_v1.0.0"><img src="https://img.shields.io/badge/OPEN%20PROJECT-NETRECONX-0E7490?style=for-the-badge&logo=github&logoColor=white" alt="Open NetReconX" /></a>
-<img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/REACT-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-<img src="https://img.shields.io/badge/NETWORK%20SECURITY-DC2626?style=flat-square&logo=wireshark&logoColor=white" alt="Network security" />
-
-A Python-based network reconnaissance and authorized security assessment tool with a companion React dashboard.
-
-**Documented capabilities:** DNS record and subdomain enumeration, TCP port scanning with banner grabbing, service fingerprinting through Nmap, HTTP security-header auditing, and JSON/HTML report generation. The dashboard documentation describes scan logs, risk summaries, severity breakdowns, and tabbed result panels.
-
-**Learning focus:** DNS, TCP networking, service identification, HTTP security headers, reporting, and security dashboard development.
-
-> **Responsible security:** Use reconnaissance and analysis tools only on systems you own or have explicit permission to assess. Follow the written scope and applicable laws.
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">01 · NEXORA Assistant</h3>
+      <p align="center"><strong>Reverse Engineering &amp; Intelligence Platform</strong></p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/RUST-CORE-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust core" />
+        <img src="https://img.shields.io/badge/STATUS-EARLY%20STAGE-CA8A04?style=flat-square" alt="Early stage" />
+      </p>
+      <p>An evidence-first reverse-engineering platform concept. Its documented architecture plans a Rust analysis core, modular analysis capabilities, sandboxing, evidence-linked findings, and agent integrations through MCP and REST APIs.</p>
+      <p><strong>Planned:</strong> file and binary identification, metadata analysis, dependency exploration, controlled dynamic analysis, vulnerability triage, CLI, and dashboard.</p>
+      <p align="center"><a href="https://github.com/cyberworlduniversity/NEXORA"><img src="https://img.shields.io/badge/VIEW%20PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View NEXORA" /></a></p>
+      <p align="center"><sub>Repository initialization stage · Not production-ready</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">02 · ROVA</h3>
+      <p align="center"><strong>Open-World Game Project</strong></p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/UNITY-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity" />
+        <img src="https://img.shields.io/badge/STATUS-PLANNING-CA8A04?style=flat-square" alt="Planning" />
+      </p>
+      <p>A mobile-focused open-world action and driving game concept under ROVA Studios, with an intended island environment, exploration, vehicles, and an urban demo experience.</p>
+      <p><strong>Current status:</strong> the GitHub repository is currently empty, so gameplay features and implementation progress are not yet documented in the repository.</p>
+      <p align="center"><a href="https://github.com/cyberworlduniversity/ROVA"><img src="https://img.shields.io/badge/VIEW%20PROJECT-0E7490?style=for-the-badge&logo=github&logoColor=white" alt="View ROVA" /></a></p>
+      <p align="center"><sub>Concept stage · Repository needs project files</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">03 · AstraCore Nova</h3>
+      <p align="center"><strong>Experimental Computing Prototype</strong></p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/PYTHON-STANDARD%20LIBRARY-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python standard library" />
+        <img src="https://img.shields.io/badge/PROTOTYPE-0.1-CA8A04?style=flat-square" alt="Prototype 0.1" />
+      </p>
+      <p>A clean-room experiment exploring direct Unicode character-stream processing, bounded numerical field updates, and associative recall. It is a computational prototype, not a conventional trained language model.</p>
+      <p><strong>Research focus:</strong> deterministic encoding, retrieval experiments, runtime and memory measurement, and reproducible evaluation.</p>
+      <p align="center"><a href="https://github.com/cyberworlduniversity/AstraCoreNova"><img src="https://img.shields.io/badge/VIEW%20PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="View AstraCore Nova" /></a></p>
+      <p align="center"><sub>Prototype 0.1 · No general-purpose language-model training</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">04 · NovaOS</h3>
+      <p align="center"><strong>Operating System Project</strong></p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/OS%20DEVELOPMENT-2563EB?style=flat-square&logo=linux&logoColor=white" alt="OS development" />
+        <img src="https://img.shields.io/badge/STATUS-PLANNING-CA8A04?style=flat-square" alt="Planning" />
+      </p>
+      <p>A dedicated project space for the NovaOS operating-system work.</p>
+      <p><strong>Current status:</strong> the repository is currently empty. Architecture, supported platforms, features, and development milestones are not yet documented there.</p>
+      <p align="center"><a href="https://github.com/cyberworlduniversity/NovaOS"><img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View NovaOS" /></a></p>
+      <p align="center"><sub>Early stage · Repository needs project files</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">05 · AstraCoreLLM</h3>
+      <p align="center"><strong>Language Model Research Project</strong></p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/AI%20RESEARCH-7C3AED?style=flat-square&logo=artificialintelligence&logoColor=white" alt="AI research" />
+        <img src="https://img.shields.io/badge/STATUS-PLANNING-CA8A04?style=flat-square" alt="Planning" />
+      </p>
+      <p>A dedicated project space for AstraCoreLLM research and development.</p>
+      <p><strong>Current status:</strong> the repository is currently empty. Model architecture, datasets, training methods, capabilities, and evaluation results are not yet documented; no performance claims are made.</p>
+      <p align="center"><a href="https://github.com/cyberworlduniversity/AstraCoreLLM"><img src="https://img.shields.io/badge/VIEW%20PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View AstraCoreLLM" /></a></p>
+      <p align="center"><sub>Early stage · Repository needs project files</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">06 · NetReconX</h3>
+      <p align="center"><strong>Network Reconnaissance Engine</strong></p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/REACT-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+        <img src="https://img.shields.io/badge/NETWORK%20SECURITY-0E7490?style=flat-square&logo=wireshark&logoColor=white" alt="Network security" />
+      </p>
+      <p>A Python-based network reconnaissance and authorized security assessment tool with a companion React dashboard.</p>
+      <p><strong>Documented:</strong> DNS and subdomain enumeration, TCP port scanning with banner grabbing, Nmap-based service fingerprinting, HTTP security-header auditing, and JSON/HTML reports.</p>
+      <p align="center"><a href="https://github.com/cyberworlduniversity/NetReconX_v1.0.0"><img src="https://img.shields.io/badge/VIEW%20PROJECT-0E7490?style=for-the-badge&logo=github&logoColor=white" alt="View NetReconX" /></a></p>
+      <p align="center"><sub>Authorized testing only · Python + React dashboard</sub></p>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=1800&pause=600&color=FB923C&center=true&vCenter=true&width=850&lines=THINK+SECURE.+BUILD+SMART.+STAY+CURIOUS.;BREAK+LIMITS%2C+NOT+ETHICS.;CODE+WITH+PURPOSE.+DEFEND+WITH+KNOWLEDGE.;INNOVATION+STARTS+WITH+ONE+EXPERIMENT.;LEARN+TODAY.+ENGINEER+TOMORROW." alt="Animated project slogans" />
-
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=1800&pause=600&color=22D3EE&center=true&vCenter=true&width=850&lines=THINK+SECURE.+BUILD+SMART.+STAY+CURIOUS.;BREAK+LIMITS%2C+NOT+ETHICS.;CODE+WITH+PURPOSE.+DEFEND+WITH+KNOWLEDGE.;INNOVATION+STARTS+WITH+ONE+EXPERIMENT.;LEARN+TODAY.+ENGINEER+TOMORROW." alt="Animated project slogans" />
 </div>
+
+> **Responsible security:** Use reconnaissance and analysis tools only on systems you own or have explicit permission to assess. Follow the written scope and applicable laws.
 
 
 ## Personal Learning Roadmap
