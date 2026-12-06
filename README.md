@@ -27,7 +27,7 @@
 
 <div align="center">
 
-**[ABOUT](#about-me) · [LEARNING](#learning-lab) · [SKILLS](#technology-toolkit) · [ROADMAP](#learning-roadmap) · [CONTRIBUTIONS](#contribution-snake) · [CONNECT](#connect)**
+**[ABOUT](#about-me) · [CWU](#cyber-world-university-cwu) · [SKILLS](#technology-toolkit) · [PROJECTS](#featured-cybersecurity--innovation-projects) · [ROADMAP](#learning-roadmap) · [CONTRIBUTIONS](#contribution-snake) · [CONNECT](#connect)**
 
 </div>
 
@@ -230,6 +230,89 @@ As Founder & CEO, I work toward building learning content and educational opport
 - Linux and networking fundamentals tutorials
 - Python documentation and coding exercises
 - Legal cybersecurity practice labs and capture-the-flag exercises
+
+
+## Featured Cybersecurity & Innovation Projects
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/PROJECT%20SHOWCASE-CYBER%20WORLD%20UNIVERSITY-0B1020?style=for-the-badge&logo=github&logoColor=white" alt="Cyber World University project showcase" />
+<img src="https://img.shields.io/badge/SECURITY-DEFENSIVE%20%26%20EDUCATIONAL-0E7490?style=for-the-badge&logo=owasp&logoColor=white" alt="Defensive security projects" />
+<img src="https://img.shields.io/badge/INNOVATION-RESEARCH%20%26%20DEVELOPMENT-7C3AED?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Innovation projects" />
+
+</div>
+
+These selected repositories are published under the **Cyber World University GitHub account**. The summaries below describe the projects based on their repository documentation; experimental and early-stage work is labelled clearly.
+
+### 01 · NetReconX — Network Reconnaissance Engine
+
+<a href="https://github.com/cyberworlduniversity/NetReconX_v1.0.0"><img src="https://img.shields.io/badge/VIEW%20PROJECT-NetReconX-0E7490?style=for-the-badge&logo=github" alt="View NetReconX" /></a>
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/REACT-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+
+A network reconnaissance and authorized security assessment project. Its documented workflow combines DNS information gathering, TCP port checks, service banner inspection, HTTP security-header review, and structured report generation. A React dashboard presents scan output, risk summaries, and findings.
+
+**Learning value:** networking, DNS, ports, HTTP headers, security reporting, and dashboard design.
+
+### 02 · Password Strength Checker
+
+<a href="https://github.com/cyberworlduniversity/password_strength_checker"><img src="https://img.shields.io/badge/VIEW%20PROJECT-PASSWORD%20CHECKER-2563EB?style=for-the-badge&logo=github" alt="View password checker" /></a>
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/STANDARD%20LIBRARY-374151?style=flat-square" alt="Standard library" />
+
+A command-line learning tool that evaluates password quality using length, character variety, estimated entropy, and common-pattern checks. It classifies results and provides suggestions for stronger password habits.
+
+**Learning value:** Python fundamentals, input analysis, entropy concepts, and practical account security awareness.
+
+### 03 · Phishing URL Detector
+
+<a href="https://github.com/cyberworlduniversity/phishing-url-detector"><img src="https://img.shields.io/badge/VIEW%20PROJECT-PHISHING%20URL%20DETECTOR-DC2626?style=for-the-badge&logo=github" alt="View phishing URL detector" /></a>
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/OFFLINE%20HEURISTICS-7C3AED?style=flat-square" alt="Offline heuristics" />
+
+A Python-based defensive awareness tool that checks URLs for suspicious characteristics such as lookalike domains, risky keywords, unusual URL structures, raw IP hosts, and redirect-style parameters. It produces a heuristic risk indication; results are warnings for review, not proof that a site is malicious or safe.
+
+**Learning value:** URL parsing, phishing awareness, defensive heuristics, and safe browsing practices.
+
+### 04 · AI Study Assistant
+
+<a href="https://github.com/cyberworlduniversity/AI-Study-Assistant"><img src="https://img.shields.io/badge/VIEW%20PROJECT-AI%20STUDY%20ASSISTANT-7C3AED?style=for-the-badge&logo=github" alt="View AI Study Assistant" /></a>
+<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
+<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+
+A local-first study companion that searches its bundled learning notes in the browser. The documented version includes a small subject/topic index and does not rely on a remote generative-AI service, backend, or online account system. Its answers are limited to the content in its local library.
+
+**Learning value:** browser-side search, data organization, educational UX, and transparent AI/product limitations.
+
+### 05 · AstraCore Nova — Experimental Prototype
+
+<a href="https://github.com/cyberworlduniversity/AstraCoreNova"><img src="https://img.shields.io/badge/VIEW%20PROJECT-ASTRACORE%20NOVA-0891B2?style=for-the-badge&logo=github" alt="View AstraCore Nova" /></a>
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/PROTOTYPE-CA8A04?style=flat-square" alt="Prototype" />
+
+An experimental research prototype exploring direct Unicode character-stream encoding and bounded associative recall. Its README explicitly states that it is not a trained language model and does not yet provide general language understanding or fluent answer generation.
+
+**Learning value:** computational experiments, deterministic encoding, retrieval evaluation, and honest research measurement.
+
+### 06 · NEXORA — Reverse Engineering Platform
+
+<a href="https://github.com/cyberworlduniversity/NEXORA"><img src="https://img.shields.io/badge/VIEW%20PROJECT-NEXORA-6D28D9?style=for-the-badge&logo=github" alt="View NEXORA" /></a>
+<img src="https://img.shields.io/badge/RUST-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+<img src="https://img.shields.io/badge/RESEARCH%20STAGE-CA8A04?style=flat-square" alt="Research stage" />
+
+A planned, modular reverse-engineering and software-analysis platform built around evidence-first workflows, safe-by-default analysis, and sandboxing. The repository describes a staged roadmap; it is at an early initialization stage and is not presented as a production-ready analysis platform.
+
+**Learning value:** Rust architecture, static analysis foundations, evidence handling, sandbox design, and modular tooling.
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=17&duration=1900&pause=650&color=FB923C&center=true&vCenter=true&width=850&lines=BUILD+TOOLS+THAT+MAKE+THE+DIGITAL+WORLD+SAFER.;THINK+LIKE+A+DEFENDER.+BUILD+LIKE+AN+ENGINEER.;CURIOSITY+IGNITES+INNOVATION.;ETHICS+FIRST.+EVIDENCE+ALWAYS.;LEARN+TODAY.+SECURE+TOMORROW." alt="Rotating cybersecurity slogans" />
+
+</div>
+
+> **Responsible use:** Security tools are for learning, defensive analysis, and systems you own or are explicitly authorized to assess. Always follow applicable laws and written scope.
+
 
 ## Personal Learning Roadmap
 
