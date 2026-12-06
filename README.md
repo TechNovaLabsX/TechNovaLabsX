@@ -293,6 +293,14 @@ graph TD
 
 <p align="center">A curated showcase of six selected projects across cybersecurity, AI, software engineering, and game development. The project panels use a consistent two-column presentation; on narrow screens, GitHub may stack or resize the table automatically.</p>
 
+<div align="center">
+
+<img src="https://img.shields.io/badge/PROJECT%20SPOTLIGHT-ANIMATED%20SHOWCASE-0891B2?style=for-the-badge&labelColor=0B1220" alt="Animated project showcase" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=1700&pause=650&color=22D3EE&center=true&vCenter=true&width=760&lines=01+%E2%80%A2+NEXORA+Assistant%3B02+%E2%80%A2+ROVA%3B03+%E2%80%A2+AstraCore+Nova%3B04+%E2%80%A2+NovaOS%3B05+%E2%80%A2+AstraCoreLLM%3B06+%E2%80%A2+NetReconX" alt="Animated project title slider" />
+
+</div>
+
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
@@ -429,8 +437,8 @@ I aim to understand a concept, plan a small exercise, practise safely, review wh
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=TechNovaLabsX&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub profile statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TechNovaLabsX&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Most used languages" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TechNovaLabsX&theme=github_dark" alt="GitHub profile statistics" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TechNovaLabsX&theme=github_dark" alt="Most used languages" />
 
 <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=TechNovaLabsX&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
 
