@@ -4,7 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:050816,25:102A56,55:075985,80:0891B2,100:06B6D4&text=HEMANATHAN%20E&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=CYBERSECURITY%20%E2%80%A2%20DEVELOPMENT%20%E2%80%A2%20INNOVATION&descAlignY=59&descSize=14&animation=fadeIn" width="100%" alt="Animated technology banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2300&pause=800&color=22D3EE&center=true&vCenter=true&width=850&lines=Cybersecurity+Researcher;Certified+Ethical+Hacker;Software+%26+Web+Development+Learner;Exploring+AI%2C+Automation+%26+Digital+Security;Build.+Learn.+Secure.+Repeat." alt="Animated role introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2300&pause=800&color=22D3EE&center=true&vCenter=true&width=850&lines=Cybersecurity+Researcher;Certified+Ethical+Hacker;Founder+%26+CEO+%7C+Cyber+World+University;Building+Cybersecurity+Learning+Opportunities;Learn.+Build.+Secure.+Rise." alt="Animated role introduction" />
 
 <p>
   <img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-0891B2?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Cybersecurity focus" />
@@ -73,6 +73,52 @@ My profile separates what I identify with from what I am currently studying. The
 <img src="https://img.shields.io/badge/02-LEARNING%20LAB-8B5CF6?style=for-the-badge&labelColor=0B1220" alt="Learning lab section" />
 
 </div>
+
+
+## Cyber World University (CWU)
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/CWU-CYBER%20WORLD%20UNIVERSITY-0B1020?style=for-the-badge&logo=academia&logoColor=white" alt="Cyber World University" />
+<img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY%20EDUCATION-0E7490?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Cybersecurity education" />
+<img src="https://img.shields.io/badge/LEARN-ETHICAL%20HACKING-7C3AED?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Ethical hacking learning" />
+<img src="https://img.shields.io/badge/COMMUNITY-DIGITAL%20SAFETY-059669?style=for-the-badge&logo=shield&logoColor=white" alt="Digital safety" />
+<img src="https://img.shields.io/badge/MISSION-LEARN%20%7C%20PRACTISE%20%7C%20PROTECT-F97316?style=for-the-badge&logo=bookstack&logoColor=white" alt="CWU mission" />
+
+</div>
+
+**Cyber World University (CWU)** is a cybersecurity education initiative focused on making cybersecurity knowledge, ethical hacking concepts, and digital safety awareness more accessible to learners.
+
+As Founder & CEO, I work toward building learning content and educational opportunities that encourage responsible technology use, practical understanding, and continuous skill development. My stated teaching experience includes **1000+ learners** through cybersecurity courses.
+
+### CWU learning focus
+
+| Learning area | What learners can explore |
+|:---|:---|
+| Cybersecurity Fundamentals | Core security concepts, threats, risks, and safe digital habits |
+| Ethical Hacking | Ethical principles, authorized testing, and security learning labs |
+| Network Security | Networking basics and ways to understand network protection |
+| Web Security | Common web risks, secure development concepts, and OWASP topics |
+| Python for Security | Programming foundations and beginner-friendly security automation |
+| Digital Forensics | Introductory concepts for evidence awareness and digital investigation |
+| Career Roadmap | Learning paths, practical development, and cybersecurity career awareness |
+
+### CWU official platforms
+
+<div align="center">
+
+<a href="https://cyberworlduniversitycwu.dcms.site"><img src="https://img.shields.io/badge/OFFICIAL%20WEBSITE-Visit%20CWU-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="CWU official website" /></a>
+<a href="https://github.com/cyberworlduniversity"><img src="https://img.shields.io/badge/GITHUB-CWU%20Organization-181717?style=for-the-badge&logo=github&logoColor=white" alt="CWU GitHub organization" /></a>
+<a href="https://youtube.com/@cyberworlduniversity"><img src="https://img.shields.io/badge/YOUTUBE-CWU%20Learning%20Channel-DC2626?style=for-the-badge&logo=youtube&logoColor=white" alt="CWU YouTube channel" /></a>
+
+</div>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2200&pause=700&color=F97316&center=true&vCenter=true&width=760&lines=IGNITE+YOUR+CYBERSECURITY+JOURNEY;LEARN+ETHICALLY.+PRACTISE+RESPONSIBLY.;KNOWLEDGE+IS+THE+FIRST+LINE+OF+DEFENCE." alt="Animated Cyber World University slogan" />
+
+</div>
+
 
 ## Learning Lab
 
