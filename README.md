@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:050816,25:102A56,55:075985,80:0891B2,100:06B6D4&text=HEMANATHAN%20E&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=CYBERSECURITY%20%E2%80%A2%20CYBER%20PSYCHOLOGY%20%E2%80%A2%20SOFTWARE%20DEVELOPMENT&descAlignY=59&descSize=14&animation=twinkling" width="100%" alt="Animated technology banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:050816,25:102A56,55:075985,80:0891B2,100:06B6D4&text=HEMANATHAN%20E&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=CYBERSECURITY%20%E2%80%A2%20CYBER%20PSYCHOLOGY%20%E2%80%A2%20SOFTWARE%20DEVELOPMENT&descAlignY=59&descSize=14&animation=twinkling&v=3" width="100%" alt="Animated technology banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2300&pause=800&color=22D3EE&center=true&vCenter=true&width=850&lines=Cybersecurity+Researcher;Certified+Ethical+Hacker;Cyber+Psychology+Researcher;Full+Stack+Developer;UI%2FUX+Designer;Learn.+Build.+Secure.+Rise." alt="Animated role introduction" />
 
@@ -518,7 +518,7 @@ I aim to understand a concept, plan a small exercise, practise safely, review wh
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=135&color=0:06B6D4,45:075985,100:050816&animation=twinkling" width="100%" alt="Decorative footer banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=135&color=0:06B6D4,45:075985,100:050816&animation=twinkling&v=3" width="100%" alt="Decorative footer banner" />
 
 <sub>Cybersecurity · Research · Development · Design · Continuous learning</sub>
 
