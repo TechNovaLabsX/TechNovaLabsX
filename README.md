@@ -31,6 +31,12 @@
 
 </div>
 
+<div align="center">
+
+<img src="https://img.shields.io/badge/01-ABOUT%20ME-06B6D4?style=for-the-badge&labelColor=0B1220" alt="About me section" />
+
+</div>
+
 ## About Me
 
 Hi, I'm **Hemanathan E**. I am interested in cybersecurity, ethical hacking, software development, and emerging technologies. I enjoy understanding how technology works and steadily developing practical skills through learning, experimentation, and projects.
@@ -62,6 +68,12 @@ My profile separates what I identify with from what I am currently studying. The
 </tr>
 </table>
 
+<div align="center">
+
+<img src="https://img.shields.io/badge/02-LEARNING%20LAB-8B5CF6?style=for-the-badge&labelColor=0B1220" alt="Learning lab section" />
+
+</div>
+
 ## Learning Lab
 
 <div align="center">
@@ -91,6 +103,12 @@ My profile separates what I identify with from what I am currently studying. The
 - Use Git and GitHub consistently to track learning projects.
 - Write short notes explaining concepts in my own words.
 
+<div align="center">
+
+<img src="https://img.shields.io/badge/03-AREAS%20OF%20INTEREST-F97316?style=for-the-badge&labelColor=0B1220" alt="Areas of interest section" />
+
+</div>
+
 ## Areas of Interest
 
 <div align="center">
@@ -102,6 +120,12 @@ My profile separates what I identify with from what I am currently studying. The
 | Network Fundamentals | Frontend & Backend | Cloud Technologies |
 | Threat Analysis | Secure Coding | Developer Experience |
 | Digital Safety | Open Source | Technology Research |
+
+</div>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/04-TECHNOLOGY%20TOOLKIT-10B981?style=for-the-badge&labelColor=0B1220" alt="Technology toolkit section" />
 
 </div>
 
