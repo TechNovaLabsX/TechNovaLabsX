@@ -331,7 +331,7 @@ The demos use sample data where noted. The source links are useful if you want t
 | **Online Portfolio Builder** | Create a portfolio with the guided editor, compare layouts, and export your HTML. | [Source](https://github.com/TechNovaLabsX/Online-Portfolio-Builder) · [Live app](https://online-portfolio-builder-two.vercel.app/) |
 | **Online Quiz Application** | Try timed or untimed quizzes, check missed answers, and practise using text notes. | [Source](https://github.com/TechNovaLabsX/Online-Quiz-Application) · [Live app](https://online-quiz-application-omega.vercel.app/) |
 | **College Transport Information Portal** | Compare departure times and export a trip plan using sample college routes. | [Source](https://github.com/TechNovaLabsX/College-Transport-Information-Portal) · [Live app](https://college-transport-information-porta-two.vercel.app/) |
-| **Link and Password Safety** | Review URL structure and practise spotting weak passwords without entering a real password. | [Source](https://github.com/TechNovaLabsX/Fake-Link-and-Password-Security-Website) · [Live app](https://fake-link-password-security.vercel.app/) |
+| **Link and Password Safety** | Review URL structure and practise spotting weak passwords without entering a real password. | — |
 | **CareerMatch AI** | Compare résumé text with a job description to find matching terms and gaps. | [Source](https://github.com/TechNovaLabsX/CareerMatch-AI) · [Live app](https://careermatch-ai-mocha.vercel.app/) |
 | **TruthGuard AI** | Organize and weigh supporting and opposing evidence before drawing a conclusion. | [Source](https://github.com/TechNovaLabsX/TruthGuard-AI) · [Live app](https://truthguard-ai-pi.vercel.app/) |
 | **MediPredict AI** | Learn what model thresholds and false positives mean using fictional records. This is not medical advice. | [Source](https://github.com/TechNovaLabsX/MediPredict-AI) · [Live app](https://medipredict-ai-tau.vercel.app/) |
@@ -345,7 +345,7 @@ These project spaces are separate from the live apps above. Check the individual
 
 - **Learning & observation:** [EduPredict AI](https://github.com/TechNovaLabsX/EduPredict-AI), [AgriVision AI](https://github.com/TechNovaLabsX/AgriVision-AI), [EcoMonitor](https://github.com/TechNovaLabsX/EcoMonitor)
 - **Everyday data workflows:** [SalesVision](https://github.com/TechNovaLabsX/SalesVision), [TrafficMind](https://github.com/TechNovaLabsX/TrafficMind), [StockSense](https://github.com/TechNovaLabsX/StockSense)
-- **Defensive tools:** [WebSecure](https://github.com/TechNovaLabsX/WebSecure), [CyberTrace](https://github.com/TechNovaLabsX/CyberTrace), [SafeVault](https://github.com/TechNovaLabsX/SafeVault), [FraudShield](https://github.com/TechNovaLabsX/FraudShield)
+- **Defensive tools:** WebSecure, CyberTrace, SafeVault, FraudShield
 
 </details>
 
@@ -384,7 +384,7 @@ These project spaces are separate from the live apps above. Check the individual
       </p>
       <p>An evidence-first reverse-engineering platform concept. Its documented architecture plans a Rust analysis core, modular analysis capabilities, sandboxing, evidence-linked findings, and agent integrations through MCP and REST APIs.</p>
       <p><strong>Planned:</strong> file and binary identification, metadata analysis, dependency exploration, controlled dynamic analysis, vulnerability triage, CLI, and dashboard.</p>
-      <p align="center"><a href="https://github.com/cyberworlduniversity/NEXORA"><img src="https://img.shields.io/badge/VIEW%20PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View NEXORA" /></a></p>
+
       <p align="center"><sub>Repository initialization stage · Not production-ready</sub></p>
     </td>
     <td width="50%" valign="top">
@@ -449,7 +449,7 @@ These project spaces are separate from the live apps above. Check the individual
       </p>
       <p>A Python-based network reconnaissance and authorized security assessment tool with a companion React dashboard.</p>
       <p><strong>Documented:</strong> DNS and subdomain enumeration, TCP port scanning with banner grabbing, Nmap-based service fingerprinting, HTTP security-header auditing, and JSON/HTML reports.</p>
-      <p align="center"><a href="https://github.com/cyberworlduniversity/NetReconX_v1.0.0"><img src="https://img.shields.io/badge/VIEW%20PROJECT-0E7490?style=for-the-badge&logo=github&logoColor=white" alt="View NetReconX" /></a></p>
+
       <p align="center"><sub>Authorized testing only · Python + React dashboard</sub></p>
     </td>
   </tr>
