@@ -315,6 +315,44 @@ graph TD
 
 <div align="center">
 
+<img src="./assets/portfolio-workbench.svg" width="100%" alt="Project Workbench: browse source repositories, public demos, and projects in development" />
+
+</div>
+
+### TechNovaLabsX · Personal projects
+
+The demos use sample data where noted. The source links are useful if you want to see how an app works, try it locally, or report an issue.
+
+| Project | What you can try | Open |
+| :-- | :-- | :-- |
+| **Study Solver AI** | Ask study questions in Tamil or English, or use curated lessons and revision tools on the static preview. Check important answers against a reliable source. | [Source](https://github.com/TechNovaLabsX/Study-Solver-AI) · [Live app](https://study-solver-ai.vercel.app/) |
+| **Online Resume Builder** | Build a résumé, preview templates, print a PDF, and review text-based keyword suggestions. | [Source](https://github.com/TechNovaLabsX/Online-Resume-Builder) · [Live app](https://online-resume-builder-sand.vercel.app/) |
+| **Students Attendance Tracker** | Explore an attendance workflow with a fictional campus and sample staff roles. | [Source](https://github.com/TechNovaLabsX/Students-Attendance-Tracker) · [Campus demo](https://students-attendance-tracker-bay.vercel.app/campus-demo/) |
+| **Online Portfolio Builder** | Create a portfolio with the guided editor, compare layouts, and export your HTML. | [Source](https://github.com/TechNovaLabsX/Online-Portfolio-Builder) · [Live app](https://online-portfolio-builder-two.vercel.app/) |
+| **Online Quiz Application** | Try timed or untimed quizzes, check missed answers, and practise using text notes. | [Source](https://github.com/TechNovaLabsX/Online-Quiz-Application) · [Live app](https://online-quiz-application-omega.vercel.app/) |
+| **College Transport Information Portal** | Compare departure times and export a trip plan using sample college routes. | [Source](https://github.com/TechNovaLabsX/College-Transport-Information-Portal) · [Live app](https://college-transport-information-porta-two.vercel.app/) |
+| **Link and Password Safety** | Review URL structure and practise spotting weak passwords without entering a real password. | [Source](https://github.com/TechNovaLabsX/Fake-Link-and-Password-Security-Website) · [Live app](https://fake-link-password-security.vercel.app/) |
+| **CareerMatch AI** | Compare résumé text with a job description to find matching terms and gaps. | [Source](https://github.com/TechNovaLabsX/CareerMatch-AI) · [Live app](https://careermatch-ai-mocha.vercel.app/) |
+| **TruthGuard AI** | Organize and weigh supporting and opposing evidence before drawing a conclusion. | [Source](https://github.com/TechNovaLabsX/TruthGuard-AI) · [Live app](https://truthguard-ai-pi.vercel.app/) |
+| **MediPredict AI** | Learn what model thresholds and false positives mean using fictional records. This is not medical advice. | [Source](https://github.com/TechNovaLabsX/MediPredict-AI) · [Live app](https://medipredict-ai-tau.vercel.app/) |
+
+<img src="./assets/project-tracks.svg" width="100%" alt="Three project tracks: learning, everyday web workflows, and defensive tools" />
+
+<details>
+<summary><strong>Explore newer repositories</strong></summary>
+
+These project spaces are separate from the live apps above. Check the individual repository for its current status before relying on a feature.
+
+- **Learning & observation:** [EduPredict AI](https://github.com/TechNovaLabsX/EduPredict-AI), [AgriVision AI](https://github.com/TechNovaLabsX/AgriVision-AI), [EcoMonitor](https://github.com/TechNovaLabsX/EcoMonitor)
+- **Everyday data workflows:** [SalesVision](https://github.com/TechNovaLabsX/SalesVision), [TrafficMind](https://github.com/TechNovaLabsX/TrafficMind), [StockSense](https://github.com/TechNovaLabsX/StockSense)
+- **Defensive tools:** [WebSecure](https://github.com/TechNovaLabsX/WebSecure), [CyberTrace](https://github.com/TechNovaLabsX/CyberTrace), [SafeVault](https://github.com/TechNovaLabsX/SafeVault), [FraudShield](https://github.com/TechNovaLabsX/FraudShield)
+
+</details>
+
+### CyberWorld University · Selected technical work
+
+<div align="center">
+
 <img src="https://capsule-render.vercel.app/api?type=rect&height=95&color=0:081A3A,35:075985,70:6D28D9,100:0891B2&text=PROJECT%20SHOWCASE&fontColor=FFFFFF&fontSize=30&fontAlignY=52&animation=twinkling" width="100%" alt="Animated project showcase banner" />
 
 </div>
