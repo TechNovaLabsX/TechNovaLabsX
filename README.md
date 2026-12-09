@@ -28,7 +28,7 @@
 
 <div align="center">
 
-**[START HERE](#start-here) · [BOOKS](#a4-learning-library) · [ABOUT](#about-me) · [INTERESTS](#areas-of-interest) · [SKILLS](#technology-toolkit) · [PROJECTS](#my-projects--technical-work) · [ROADMAP](#personal-learning-roadmap) · [CONTRIBUTIONS](#contribution-snake) · [CONNECT](#connect)**
+**[ABOUT](#about-me) · [INTERESTS](#areas-of-interest) · [SKILLS](#technology-toolkit) · [PROJECTS](#my-projects--technical-work) · [ROADMAP](#personal-learning-roadmap) · [CONTRIBUTIONS](#contribution-snake) · [CONNECT](#connect)**
 
 </div>
 
@@ -43,30 +43,6 @@
 <img src="https://img.shields.io/badge/01-ABOUT%20ME-06B6D4?style=for-the-badge&labelColor=0B1220" alt="About me section" />
 
 </div>
-
-## Start Here
-
-**B.Sc. Computer Science student · Certified Ethical Hacker (CEH) · Builder of browser-first tools for learning and careers**
-
-- **[Personal portfolio](https://hemanathan-portfolio-sepia.vercel.app/)** — background, project demos, and design notes.
-- **[A4 Learning Library](https://hemanathan-portfolio-sepia.vercel.app/writing.html#books)** — five downloadable beginner guides with color covers, illustrated lessons, and practical workbooks. Each book has clickable contents, offline programs, and assignments.
-- **[Study Solver AI](https://github.com/TechNovaLabsX/Study-Solver-AI)** — Tamil and English study tools and offline revision activities.
-- **[Online Resume Builder](https://github.com/TechNovaLabsX/Online-Resume-Builder)** — draft, preview, and export a résumé.
-- **[Students Attendance Tracker](https://github.com/TechNovaLabsX/Students-Attendance-Tracker)** — explore a browser-based attendance workflow using fictional campus records.
-
-## A4 Learning Library
-
-These are AI-assisted educational guides prepared for this portfolio. The cybersecurity volumes focus on defense, authorization, and responsible reporting.
-
-| Guide | What you can practise | PDF |
-| --- | --- | --- |
-| Artificial Intelligence | Write clear prompts, verify answers, protect data, and evaluate outputs | [68 pages](https://hemanathan-portfolio-sepia.vercel.app/books/ai-literacy.pdf) |
-| Cybersecurity | Improve account safety, backups, and incident readiness | [66 pages](https://hemanathan-portfolio-sepia.vercel.app/books/cybersecurity-fundamentals.pdf) |
-| Ethical Security and Responsible Disclosure | Define scope, handle evidence, and report issues responsibly | [67 pages](https://hemanathan-portfolio-sepia.vercel.app/books/ethical-security.pdf) |
-| Web Programming with JavaScript | Build and test accessible browser interfaces | [66 pages](https://hemanathan-portfolio-sepia.vercel.app/books/javascript.pdf) |
-| Python Programming | Work with data, files, command-line tools, and tests | [66 pages](https://hemanathan-portfolio-sepia.vercel.app/books/python.pdf) |
-
-[See all book covers and project notes →](https://hemanathan-portfolio-sepia.vercel.app/writing.html#books)
 
 ## About Me
 
