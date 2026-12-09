@@ -331,7 +331,7 @@ The demos use sample data where noted. The source links are useful if you want t
 | **Online Portfolio Builder** | Create a portfolio with the guided editor, compare layouts, and export your HTML. | [Source](https://github.com/TechNovaLabsX/Online-Portfolio-Builder) · [Live app](https://online-portfolio-builder-two.vercel.app/) |
 | **Online Quiz Application** | Try timed or untimed quizzes, check missed answers, and practise using text notes. | [Source](https://github.com/TechNovaLabsX/Online-Quiz-Application) · [Live app](https://online-quiz-application-omega.vercel.app/) |
 | **College Transport Information Portal** | Compare departure times and export a trip plan using sample college routes. | [Source](https://github.com/TechNovaLabsX/College-Transport-Information-Portal) · [Live app](https://college-transport-information-porta-two.vercel.app/) |
-| **Link and Password Safety** | Review URL structure and practise spotting weak passwords without entering a real password. | — |
+| **Link and Password Safety** | Review URL structure and practise spotting weak passwords without entering a real password. | [Source](https://github.com/TechNovaLabsX/Fake-Link-and-Password-Security-Website) · [Live app](https://fake-link-password-security.vercel.app/) |
 | **CareerMatch AI** | Compare résumé text with a job description to find matching terms and gaps. | [Source](https://github.com/TechNovaLabsX/CareerMatch-AI) · [Live app](https://careermatch-ai-mocha.vercel.app/) |
 | **TruthGuard AI** | Organize and weigh supporting and opposing evidence before drawing a conclusion. | [Source](https://github.com/TechNovaLabsX/TruthGuard-AI) · [Live app](https://truthguard-ai-pi.vercel.app/) |
 | **MediPredict AI** | Learn what model thresholds and false positives mean using fictional records. This is not medical advice. | [Source](https://github.com/TechNovaLabsX/MediPredict-AI) · [Live app](https://medipredict-ai-tau.vercel.app/) |
@@ -345,122 +345,9 @@ These project spaces are separate from the live apps above. Check the individual
 
 - **Learning & observation:** [EduPredict AI](https://github.com/TechNovaLabsX/EduPredict-AI), [AgriVision AI](https://github.com/TechNovaLabsX/AgriVision-AI), [EcoMonitor](https://github.com/TechNovaLabsX/EcoMonitor)
 - **Everyday data workflows:** [SalesVision](https://github.com/TechNovaLabsX/SalesVision), [TrafficMind](https://github.com/TechNovaLabsX/TrafficMind), [StockSense](https://github.com/TechNovaLabsX/StockSense)
-- **Defensive tools:** WebSecure, CyberTrace, SafeVault, FraudShield
+- **Defensive tools:** [WebSecure](https://github.com/TechNovaLabsX/WebSecure), [CyberTrace](https://github.com/TechNovaLabsX/CyberTrace), [SafeVault](https://github.com/TechNovaLabsX/SafeVault), [FraudShield](https://github.com/TechNovaLabsX/FraudShield)
 
 </details>
-
-### CyberWorld University · Selected technical work
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=95&color=0:081A3A,35:075985,70:6D28D9,100:0891B2&text=PROJECT%20SHOWCASE&fontColor=FFFFFF&fontSize=30&fontAlignY=52&animation=twinkling" width="100%" alt="Animated project showcase banner" />
-
-</div>
-
-
-<div align="center">
-  <img src="https://img.shields.io/badge/06%20SELECTED%20PROJECTS-0EA5E9?style=for-the-badge&labelColor=0B1220" alt="Six selected projects" />
-  <img src="https://img.shields.io/badge/CYBERSECURITY%20%7C%20AI%20%7C%20SOFTWARE-7C3AED?style=for-the-badge&labelColor=0B1220" alt="Project focus" />
-</div>
-
-<p align="center">A curated showcase of six selected projects across cybersecurity, AI, software engineering, and game development. The project panels use a consistent two-column presentation; on narrow screens, GitHub may stack or resize the table automatically.</p>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/PROJECT%20SPOTLIGHT-ANIMATED%20SHOWCASE-0891B2?style=for-the-badge&labelColor=0B1220" alt="Animated project showcase" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=1700&pause=650&color=22D3EE&center=true&vCenter=true&width=760&lines=01+%E2%80%A2+NEXORA+Assistant%3B02+%E2%80%A2+ROVA%3B03+%E2%80%A2+AstraCore+Nova%3B04+%E2%80%A2+NovaOS%3B05+%E2%80%A2+AstraCoreLLM%3B06+%E2%80%A2+NetReconX" alt="Animated project title slider" />
-
-</div>
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">01 · NEXORA Assistant</h3>
-      <p align="center"><strong>Reverse Engineering &amp; Intelligence Platform</strong></p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/RUST-CORE-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust core" />
-        <img src="https://img.shields.io/badge/STATUS-EARLY%20STAGE-CA8A04?style=flat-square" alt="Early stage" />
-      </p>
-      <p>An evidence-first reverse-engineering platform concept. Its documented architecture plans a Rust analysis core, modular analysis capabilities, sandboxing, evidence-linked findings, and agent integrations through MCP and REST APIs.</p>
-      <p><strong>Planned:</strong> file and binary identification, metadata analysis, dependency exploration, controlled dynamic analysis, vulnerability triage, CLI, and dashboard.</p>
-
-      <p align="center"><sub>Repository initialization stage · Not production-ready</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">02 · ROVA</h3>
-      <p align="center"><strong>Open-World Game Project</strong></p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/UNITY-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity" />
-        <img src="https://img.shields.io/badge/STATUS-PLANNING-CA8A04?style=flat-square" alt="Planning" />
-      </p>
-      <p>A mobile-focused open-world action and driving game concept under ROVA Studios, with an intended island environment, exploration, vehicles, and an urban demo experience.</p>
-      <p><strong>Current status:</strong> the GitHub repository is currently empty, so gameplay features and implementation progress are not yet documented in the repository.</p>
-      <p align="center"><a href="https://github.com/cyberworlduniversity/ROVA"><img src="https://img.shields.io/badge/VIEW%20PROJECT-0E7490?style=for-the-badge&logo=github&logoColor=white" alt="View ROVA" /></a></p>
-      <p align="center"><sub>Concept stage · Repository needs project files</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">03 · AstraCore Nova</h3>
-      <p align="center"><strong>Experimental Computing Prototype</strong></p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/PYTHON-STANDARD%20LIBRARY-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python standard library" />
-        <img src="https://img.shields.io/badge/PROTOTYPE-0.1-CA8A04?style=flat-square" alt="Prototype 0.1" />
-      </p>
-      <p>A clean-room experiment exploring direct Unicode character-stream processing, bounded numerical field updates, and associative recall. It is a computational prototype, not a conventional trained language model.</p>
-      <p><strong>Research focus:</strong> deterministic encoding, retrieval experiments, runtime and memory measurement, and reproducible evaluation.</p>
-      <p align="center"><a href="https://github.com/cyberworlduniversity/AstraCoreNova"><img src="https://img.shields.io/badge/VIEW%20PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="View AstraCore Nova" /></a></p>
-      <p align="center"><sub>Prototype 0.1 · No general-purpose language-model training</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">04 · NovaOS</h3>
-      <p align="center"><strong>Operating System Project</strong></p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/OS%20DEVELOPMENT-2563EB?style=flat-square&logo=linux&logoColor=white" alt="OS development" />
-        <img src="https://img.shields.io/badge/STATUS-PLANNING-CA8A04?style=flat-square" alt="Planning" />
-      </p>
-      <p>A dedicated project space for the NovaOS operating-system work.</p>
-      <p><strong>Current status:</strong> the repository is currently empty. Architecture, supported platforms, features, and development milestones are not yet documented there.</p>
-      <p align="center"><a href="https://github.com/cyberworlduniversity/NovaOS"><img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View NovaOS" /></a></p>
-      <p align="center"><sub>Early stage · Repository needs project files</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">05 · AstraCoreLLM</h3>
-      <p align="center"><strong>Language Model Research Project</strong></p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/AI%20RESEARCH-7C3AED?style=flat-square&logo=artificialintelligence&logoColor=white" alt="AI research" />
-        <img src="https://img.shields.io/badge/STATUS-PLANNING-CA8A04?style=flat-square" alt="Planning" />
-      </p>
-      <p>A dedicated project space for AstraCoreLLM research and development.</p>
-      <p><strong>Current status:</strong> the repository is currently empty. Model architecture, datasets, training methods, capabilities, and evaluation results are not yet documented; no performance claims are made.</p>
-      <p align="center"><a href="https://github.com/cyberworlduniversity/AstraCoreLLM"><img src="https://img.shields.io/badge/VIEW%20PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View AstraCoreLLM" /></a></p>
-      <p align="center"><sub>Early stage · Repository needs project files</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">06 · NetReconX</h3>
-      <p align="center"><strong>Network Reconnaissance Engine</strong></p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/REACT-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-        <img src="https://img.shields.io/badge/NETWORK%20SECURITY-0E7490?style=flat-square&logo=wireshark&logoColor=white" alt="Network security" />
-      </p>
-      <p>A Python-based network reconnaissance and authorized security assessment tool with a companion React dashboard.</p>
-      <p><strong>Documented:</strong> DNS and subdomain enumeration, TCP port scanning with banner grabbing, Nmap-based service fingerprinting, HTTP security-header auditing, and JSON/HTML reports.</p>
-
-      <p align="center"><sub>Authorized testing only · Python + React dashboard</sub></p>
-    </td>
-  </tr>
-</table>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=1800&pause=600&color=22D3EE&center=true&vCenter=true&width=850&lines=THINK+SECURE.+BUILD+SMART.+STAY+CURIOUS.;BREAK+LIMITS%2C+NOT+ETHICS.;CODE+WITH+PURPOSE.+DEFEND+WITH+KNOWLEDGE.;INNOVATION+STARTS+WITH+ONE+EXPERIMENT.;LEARN+TODAY.+ENGINEER+TOMORROW." alt="Animated project slogans" />
-</div>
-
-> **Responsible security:** Use reconnaissance and analysis tools only on systems you own or have explicit permission to assess. Follow the written scope and applicable laws.
-
 
 ## Personal Learning Roadmap
 
