@@ -46,7 +46,7 @@
 
 ## About Me
 
-Hi, I'm **Hemanathan E**. I am a **Cybersecurity Researcher, Certified Ethical Hacker (CEH), and Cyber Psychology Researcher** with interests in full-stack development and UI/UX design. I explore how people interact with technology, how digital systems can be secured, and how useful software can be designed and built. I also have experience teaching cybersecurity concepts to **1000+ learners**.
+Hi, I'm **Hemanathan E**. I am a **Cybersecurity Researcher, Certified Ethical Hacker (CEH), and Cyber Psychology Researcher** with interests in full-stack development and UI/UX design. I explore how people interact with technology, how digital systems can be secured, and how useful software can be designed and built.
 
 I am continuously developing my technical knowledge through research, structured learning, practical experiments, and project work. My goal is to combine security awareness, human-centred thinking, and software engineering to create technology that is useful and responsible.
 
