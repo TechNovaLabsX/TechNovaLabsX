@@ -221,27 +221,27 @@ My profile separates what I identify with from what I am currently studying. The
 
 <p align="center"><b>Programming languages — learning and exploring</b></p>
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts,go,rust&perline=8&theme=dark" alt="Programming language icons" />
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js&perline=5&theme=dark" alt="Programming language icons" />
 </div>
 
 <p align="center"><b>Web & application development — learning and exploring</b></p>
 <div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,vite,tailwind,nextjs&perline=8&theme=dark" alt="Web development technology icons" />
+<img src="https://skillicons.dev/icons?i=html,css&perline=2&theme=dark" alt="Web development technology icons" />
 </div>
 
 <p align="center"><b>Operating systems & command line — learning and exploring</b></p>
 <div align="center">
-<img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,bash,powershell,docker,nginx&perline=7&theme=dark" alt="Operating system and tooling icons" />
+<img src="https://skillicons.dev/icons?i=linux,kali,ubuntu&perline=3&theme=dark" alt="Operating system and tooling icons" />
 </div>
 
 <p align="center"><b>Databases, cloud & backend — learning and exploring</b></p>
 <div align="center">
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,supabase,firebase,aws,cloudflare&perline=8&theme=dark" alt="Database and cloud technology icons" />
+<img src="https://skillicons.dev/icons?i=mysql,supabase,cloudflare&perline=3&theme=dark" alt="Database and cloud technology icons" />
 </div>
 
 <p align="center"><b>Developer tools & design — learning and exploring</b></p>
 <div align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,npm,vercel,androidstudio&perline=8&theme=dark" alt="Developer tool icons" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel&perline=5&theme=dark" alt="Developer tool icons" />
 </div>
 
 <sub>These icons show technologies on my learning and exploration list. They do not mean I have completed training or gained hands-on experience with every item.</sub>
